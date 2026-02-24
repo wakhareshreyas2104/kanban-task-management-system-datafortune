@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+
+# SQLite DB (don't commit the DB file)
+*.db
+*.sqlite
+
+# Node
+node_modules/
+dist/
+.DS_Store
+npm-debug.log*
+
+# Vite
+frontend/.env

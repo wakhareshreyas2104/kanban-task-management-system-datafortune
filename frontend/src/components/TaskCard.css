@@ -1,0 +1,114 @@
+.task-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    overflow: hidden;
+    transition: all 0.2s;
+    cursor: grab;
+}
+
+.task-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.task-card.dragging {
+    transform: rotate(2deg) scale(1.02);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    opacity: 0.9;
+}
+
+.task-priority-bar {
+    width: 4px;
+    flex-shrink: 0;
+}
+
+.task-body {
+    padding: 12px 14px;
+    flex: 1;
+}
+
+.task-title {
+    color: #fff;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin: 0 0 4px;
+    line-height: 1.4;
+}
+
+.task-desc {
+    color: rgba(255, 255, 255, 0.4);
+    font-size: 0.78rem;
+    margin: 0 0 10px;
+    line-height: 1.4;
+}
+
+.task-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.task-priority-badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.task-assignee {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.75rem;
+}
+
+.avatar {
+    width: 20px;
+    height: 20px;
+    background: linear-gradient(135deg, #7c3aed, #2563eb);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    color: #fff;
+    font-weight: 700;
+}
+
+.task-actions {
+    display: flex;
+    gap: 6px;
+    opacity: 0;
+    transition: opacity 0.2s;
+}
+
+.task-card:hover .task-actions {
+    opacity: 1;
+}
+
+.task-btn {
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 6px;
+    padding: 4px 8px;
+    cursor: pointer;
+    font-size: 0.75rem;
+    transition: background 0.2s;
+}
+
+.task-btn:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.task-btn.delete:hover {
+    background: rgba(239, 68, 68, 0.2);
+}
